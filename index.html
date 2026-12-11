@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<title>HMID PRO | پنل اختصاصی</title>
+<style>
+:root{--bg:#090b10;--card:#121722;--line:#283143;--gold:#e7bd63;--muted:#aab2c2;--white:#f5f6fa;--green:#57d69a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#252016 0,transparent 30%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;border:1px solid var(--line);border-radius:20px;background:#10141d}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:25px}.tag{color:var(--muted);font-size:12px;margin-top:7px}.badge{border:1px solid #6b5428;color:var(--gold);padding:8px 12px;border-radius:30px;font-size:12px}
+.hero{padding:34px 8px 22px}.hero h1{font-size:clamp(25px,5vw,40px);margin:0 0 12px}.hero h1 span{color:var(--gold)}.hero p{color:var(--muted);line-height:1.9;margin:0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.tab{background:#151b27;color:var(--white);border:1px solid var(--line);border-radius:14px;padding:15px;font-size:15px;font-weight:bold}.tab.active{border-color:var(--gold);color:var(--gold);background:#211c13}
+.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#151b27,#10141c);border:1px solid var(--line);border-radius:18px;padding:18px;min-height:120px}.card h3{margin:0 0 10px;color:var(--gold);font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+.action{display:inline-block;margin-top:13px;padding:10px 13px;border-radius:10px;background:#302719;color:var(--gold);font-size:12px}
+.notice{margin-top:16px;padding:15px;border:1px solid #66522d;background:#1b1812;color:#d9c99f;border-radius:14px;font-size:12px;line-height:1.9}
+.footer{text-align:center;color:#70798a;font-size:11px;padding:25px 0 8px}
+@media(max-width:600px){.wrap{padding:13px}.grid{grid-template-columns:1fr}.top{padding:15px}.badge{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div><div class="brand">HMID PRO</div><div class="tag">GAMING • NETWORK • CONTROL</div></div>
+  <div class="badge">نسخه نمایشی پنل</div>
+</header>
+<section class="hero">
+  <h1>به پنل <span>HMID PRO</span> خوش آمدی</h1>
+  <p>یک داشبورد جمع‌وجور برای ابزارهای پابجی موبایل و مدیریت اطلاعات اتصال WireGuard.</p>
+</section>
+<nav class="tabs">
+  <button class="tab active" data-tab="pubg">🎮 پابجی موبایل</button>
+  <button class="tab" data-tab="wg">🌐 WireGuard</button>
+</nav>
+<section id="pubg" class="panel active">
+ <div class="grid">
+  <article class="card"><h3>تنظیمات سنس</h3><p>راهنمای تنظیم حساسیت دوربین، ADS و ژیروسکوپ متناسب با دستگاه.</p><span class="action">به‌زودی</span></article>
+  <article class="card"><h3>پروفایل M416</h3><p>بخش راهنمای کنترل لگد و تمرین اسپری برای دوربین‌های مختلف.</p><span class="action">به‌زودی</span></article>
+  <article class="card"><h3>تنظیمات گرافیک و FPS</h3><p>اطلاعات سازگاری و تنظیمات در دسترس خود بازی؛ بدون دستکاری فایل بازی.</p><span class="action">به‌زودی</span></article>
+  <article class="card"><h3>راهنمای کنترل</h3><p>چیدمان دکمه‌ها و نکات تمرینی برای کنترل راحت‌تر بازی.</p><span class="action">به‌زودی</span></article>
+ </div>
+</section>
+<section id="wg" class="panel">
+ <div class="grid">
+  <article class="card"><h3>وضعیت اتصال</h3><p>وضعیت اتصال در این نسخه به سرور واقعی متصل نیست و صرفاً نمایشی است.</p><span class="action">دموی آفلاین</span></article>
+  <article class="card"><h3>مدیریت سرورها</h3><p>محل نمایش نام سرورها و توضیحات اتصال پس از راه‌اندازی بک‌اند امن.</p><span class="action">به‌زودی</span></article>
+  <article class="card"><h3>DNS</h3><p>راهنمای وارد کردن DNS معتبر در برنامه WireGuard یا تنظیمات دستگاه.</p><span class="action">به‌زودی</span></article>
+  <article class="card"><h3>راهنمای کانفیگ</h3><p>آموزش وارد کردن فایل کانفیگ خودت در برنامه رسمی WireGuard.</p><span class="action">به‌زودی</span></article>
+ </div>
+ <div class="notice">برای ساخت و مدیریت واقعی تونل WireGuard، این سایت به سرور، دامنه و بخش پشتیبان امن نیاز دارد. این نسخه هیچ تونل یا کانفیگ فعالی ایجاد نمی‌کند و کلید خصوصی را دریافت یا ذخیره نمی‌کند.</div>
+</section>
+<div class="footer">HMID PRO © 2026 — نسخه اولیه رابط کاربری</div>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===btn));
+ document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===btn.dataset.tab));
+}));
+</script>
+</body></html>
